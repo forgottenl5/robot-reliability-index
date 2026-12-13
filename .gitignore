@@ -1,0 +1,5 @@
+# Large or raw files kept out of the repository (full FDA data is on Hugging Face, Kaggle and Zenodo)
+raw/
+data/rri_fda_maude_nay_*.csv
+data/osha_sir_robot_working.csv
+data/osha_sir_robot_v0.csv
