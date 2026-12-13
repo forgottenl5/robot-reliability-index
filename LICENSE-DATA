@@ -1,0 +1,9 @@
+The datasets in data/ (the classification, labels and derived fields) are released under
+the Creative Commons Attribution 4.0 International licence (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The underlying records come from US government sources (OSHA Severe Injury Reports;
+FDA MAUDE via openFDA) and are public-domain US government works. The FDA states that
+openFDA data is unvalidated and must not be used to make decisions about medical care.
+
+Attribution: "Robot Reliability Index, forgottenl5, v0.2 (2026)".

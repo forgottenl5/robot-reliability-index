@@ -1,0 +1,8 @@
+{
+  "title": "Robot Reliability Index: robot failures and injuries (OSHA + FDA)",
+  "id": "forgottenl5/robot-reliability-index",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "keywords": ["robotics", "reliability", "safety", "healthcare", "manufacturing"],
+  "subtitle": "146,892 FDA surgical-robot reports + 118 hand-labelled OSHA robot injuries, structured by component, failure mode and task",
+  "description": "See README. Counts are reports, not failure rates. Robot-internals labels are provisional."
+}

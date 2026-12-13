@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Robot Reliability Index"
+version: "0.2"
+date-released: "2026-12-10"
+authors:
+  - name: "forgottenl5"
+license: CC-BY-4.0
+abstract: "A structured dataset of robot failures and robot-related injuries built from OSHA Severe Injury Reports (2015-2025, hand-labelled) and FDA MAUDE surgical-robot adverse-event reports (2000-2026, rule-classified with blind cross-checking)."
+keywords: [robotics, reliability, failure modes, safety, OSHA, FDA MAUDE, surgical robots, dataset]
+repository-code: "https://github.com/forgottenl5/robot-reliability-index"
